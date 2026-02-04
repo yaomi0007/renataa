@@ -9,7 +9,6 @@ const noTexts = [
   "buddy just klik yes",
   "anders geen bday cadeau 🎁",
   "omd klik yesss 😤",
-  "okay ga maar met arfa",
   "ill buy maltesers yo",
   "babyyy omd",
   "vgm haat je me",
@@ -18,9 +17,6 @@ const noTexts = [
   "ermmm buddy",
   "just give up",
   "ik koop je tulpen",
-  "you know u love me",
-  "wacht maar hz heb je nee geklikt",
-  "omd wil je bryan ofz",
   "PLZZZZZZ"
 ];
 
@@ -67,4 +63,5 @@ function moveNoButton() {
 yesBtn.addEventListener("click", () => {
   window.location.href = "yes.html";
 });
+
 
